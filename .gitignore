@@ -1,0 +1,66 @@
+# ==========================================
+# 1. Secrets, API Keys & GitHub Credentials
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ==========================================
+# 2. Agent Workspaces & Cloned Target Repos
+# ==========================================
+workspaces/
+cloned_repos/
+temp_repos/
+sandbox/
+repos/
+
+# ==========================================
+# 3. Agent Run Logs, Traces & Patch Outputs
+# ==========================================
+runs/
+artifacts/
+traces/
+logs/
+*.log
+*.patch
+*.diff
+
+# ==========================================
+# 4. Python Virtual Environments & Caches
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# 5. Local Databases & State Storage
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+
+# ==========================================
+# 6. Windows & VS Code Files
+# ==========================================
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
